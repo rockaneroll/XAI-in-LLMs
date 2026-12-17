@@ -5,17 +5,18 @@ This project explores the use of **Explainable AI (XAI)** techniques to interpre
 
 ---
 
-
 ## Project Overview
 
 The purpose of this project is to use XAI techniques to reveal how a language model interprets a prompt by focusing on key components of the text. Saliency maps highlight important tokens by computing gradients, while perturbation analysis evaluates the model’s reliance on these tokens by modifying or removing them and observing changes in the model’s predictions.
+
+The notebook runs the analysis on a BERT classifier fine-tuned on IMDB reviews (`textattack/bert-base-uncased-imdb`), using one prompt: "The recent advancements in AI have revolutionized various industries."
 
 ## Features
 
 - **Saliency Maps**: Compute and visualize token-level importance scores, highlighting influential tokens that shape the model’s output.
 - **Perturbation Analysis**: Modify high-saliency tokens (either by removal or substitution) and observe the effect on model predictions to validate token importance.
 - **Prediction Comparison**: Compare prediction probabilities between the original and perturbed prompts, identifying how key tokens affect model confidence.
-  
+
 ## Requirements
 
 - **Python 3.x**
@@ -26,24 +27,24 @@ The purpose of this project is to use XAI techniques to reveal how a language mo
 
 ## Project Structure
 
-- `main.ipynb` - Jupyter notebook with code and explanations for each step, including loading the model, generating saliency maps, applying perturbation analysis, and comparing model predictions.
+- `AIPI_Assignment8.ipynb` - Jupyter notebook with code and explanations for each step, including loading the model, generating saliency maps, applying perturbation analysis, and comparing model predictions.
 - `README.md` - Overview of the project with instructions for setup and execution.
+- `LICENSE` - MIT License.
 
 ## Instructions
 
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/yourusername/Explainable-AI-Language-Model-Analysis.git
-   ```
-2. Navigate to the project directory:
-   ```bash
-   cd Explainable-AI-Language-Model-Analysis
-   ```
-3. Install the required dependencies:
-   ```bash
-   pip install -r requirements.txt
-   ```
-4. Open `main.ipynb` in Jupyter Notebook or Google Colab and run each cell sequentially to reproduce the analysis.
+**1. Clone the repository**
+
+    git clone https://github.com/rockaneroll/XAI-in-LLMs.git
+    cd XAI-in-LLMs
+
+**2. Install the required dependencies**
+
+    pip install transformers torch matplotlib numpy
+
+**3. Run the notebook**
+
+Open `AIPI_Assignment8.ipynb` in Jupyter Notebook or Google Colab and run each cell sequentially to reproduce the analysis.
 
 ## Results
 
@@ -61,8 +62,6 @@ This project is licensed under the MIT License.
 
 ## Reference
 
-
 1. Bent, B. (n.d.). *Counterfactual Explanations in Explainable AI*. Retrieved from [https://github.com/brinnaebent/Duke-AI-XAI/blob/main/explainable-ml-example-notebooks/counterfactul_explanations.ipynb](https://github.com/brinnaebent/Duke-AI-XAI/blob/main/explainable-ml-example-notebooks/counterfactul_explanations.ipynb)
 
 2. Bent, B. (n.d.). *Saliency Maps in Explainable AI*. Retrieved from [https://github.com/brinnaebent/Duke-AI-XAI/blob/main/explainable-ml-example-notebooks/saliency_maps.ipynb](https://github.com/brinnaebent/Duke-AI-XAI/blob/main/explainable-ml-example-notebooks/saliency_maps.ipynb)
-
